@@ -1,0 +1,12 @@
+eclipse.preferences.version=1
+encoding//src/dao/Adherentdao.java=UTF-8
+encoding//src/dao/Bibliothecairedao.java=UTF-8
+encoding//src/dao/Documentdao.java=UTF-8
+encoding//src/util/SingletonConnection.java=UTF-8
+encoding//src/vue/AdherentMainFrame.java=UTF-8
+encoding//src/vue/GestionAdherentsPanel.java=UTF-8
+encoding//src/vue/GestionDocumentsPanel.java=UTF-8
+encoding//src/vue/GestionPretsPanel.java=UTF-8
+encoding//src/vue/GestionRetoursPanel.java=UTF-8
+encoding//src/vue/LoginFrame.java=UTF-8
+encoding/<project>=windows-1252
